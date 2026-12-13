@@ -1,0 +1,18 @@
+<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interactive Stories</title><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><link rel="manifest" href="manifest.json">
+<style>
+:root{--bg:#eef1ee;--fg:#17231f;--panel:#fff;--wood:#7a5534;--size:18px}
+[data-theme=dark]{--bg:#121a18;--fg:#e3e8e2;--panel:#1d2926;--wood:#5c432e;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+header,main{max-width:960px;margin:auto;padding:12px}header{display:flex;gap:8px;align-items:center}h1{font:600 1.4rem Georgia,serif;margin:0 auto 0 0}
+button,select{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--wood);border-radius:4px;padding:8px 12px;min-height:44px;cursor:pointer}button:disabled{opacity:.4}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.shelf{display:flex;flex-wrap:wrap;gap:20px;border-bottom:10px solid var(--wood);padding-bottom:4px}article{width:150px;display:grid;gap:4px;align-content:end}article div{display:flex;flex-wrap:wrap;gap:4px}article div button{font-size:.75rem;padding:4px 8px}
+.cover{width:150px;height:215px;color:#fff;font:1.2rem Georgia,serif;border-left:8px solid #0005;overflow:hidden;padding:8px}.cover img{width:100%;height:100%;object-fit:cover}
+.page{max-width:68ch;margin:20px auto;font:var(--size)/1.7 Georgia,serif;overflow-wrap:anywhere}.page img{max-width:100%}
+.choices{display:grid;gap:10px}.missing{border:1px dashed;padding:12px}aside,pre{white-space:pre-wrap;background:var(--panel);padding:10px}textarea{width:100%;min-height:90px;box-sizing:border-box;margin:12px 0;font:inherit;background:var(--panel);color:inherit}details label{display:block;margin:8px 0}
+input,fieldset{font:inherit;background:var(--panel);color:inherit}fieldset{display:flex;flex-wrap:wrap;gap:8px}article small{overflow-wrap:anywhere}
+main>label{display:block;margin:6px 0}
+</style>
+<header><h1>Interactive Stories</h1><button id="smaller" aria-label="Smaller text">A−</button><button id="bigger" aria-label="Bigger text">A+</button><button id="theme">Тема</button></header><main></main>
+<script src="core.js"></script><script src="samples/samples.js"></script><script src="studio.js"></script><script src="extra.js"></script><script type="importmap">{"imports":{"onnxruntime-web":"https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/+esm"}}</script><script src="tts.js"></script><script src="app.js"></script>
