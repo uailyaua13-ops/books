@@ -1,0 +1,67 @@
+TITLE: Two Paths
+TYPE: INTERACTIVE
+COVER: 0
+BOOKCASE: Fantasy Universe
+SHELF: Side Stories
+
+[SCENE: START]
+[NARRATOR: SOFT_FEMALE]
+The road split beneath an old oak.
+[IMAGE: oak.png]
+[S:AMY]
+Which way?
+[E:AMY]
+[CHOICE]
+[OPTION: A]
+Enter the forest.
+[GOTO: FOREST]
+[OPTION: B]
+Visit the house.
+[GOTO: HOUSE]
+[END_CHOICE]
+[END_SCENE]
+
+[SCENE: FOREST]
+The trees led to a clearing.
+[GOTO: CLEARING]
+[END_SCENE]
+
+[SCENE: HOUSE]
+A back door opened onto the same clearing.
+[CHOICE]
+[OPTION: A]
+Step outside.
+[GOTO: CLEARING]
+[OPTION: B]
+Stay by the fire.
+[GOTO: REST]
+[END_CHOICE]
+[END_SCENE]
+
+[SCENE: CLEARING]
+A well and a path home waited.
+[CHOICE]
+[OPTION: A]
+Go home.
+[GOTO: HOME]
+[OPTION: B]
+Look into the well.
+[GOTO: SECRET_STARS]
+[OPTION: C]
+Wait for night.
+[GOTO: NIGHT]
+[END_CHOICE]
+[END_SCENE]
+
+[ENDING: REST]
+Amy slept, and the journey waited.
+[END_ENDING]
+[ENDING: HOME]
+She was home before supper.
+[END_ENDING]
+[ENDING: SECRET_STARS]
+The well was full of stars.
+[END_ENDING]
+[ENDING: NIGHT]
+The owls showed her a new road.
+[END_ENDING]

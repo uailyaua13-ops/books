@@ -1,0 +1,49 @@
+TITLE: The Shapeshifter
+TYPE: LIVE_STORY
+COVER: 0
+
+[STATS]
+Trust.Fox: 0
+Quest.Gate: 0
+[END_STATS]
+
+[SCENE: START]
+A trapped fox watched you from beside a locked gate.
+[CHOICE]
+[OPTION: A]
+Free the fox.
+[GOTO: GIFT]
+[OPTION: B]
+Walk to the gate.
+[GOTO: GATE]
+[END_CHOICE]
+[END_SCENE]
+
+[SCENE: GIFT]
+[ITEM: +Shapeshift]
+[SET: Trust.Fox += 1]
+[SET: Quest.Gate = 1]
+The fox taught you to change shape.
+[GOTO: GATE]
+[END_SCENE]
+
+[SCENE: GATE]
+The iron bars were narrow.
+[CHOICE]
+[OPTION: A]
+Become a bird and fly over.
+[CONDITION: has Shapeshift]
+[GOTO: FREE]
+[OPTION: B]
+Wait outside.
+[CONDITION: lacks Shapeshift]
+[GOTO: WAIT]
+[END_CHOICE]
+[END_SCENE]
+
+[ENDING: FREE]
+You soared into the garden.
+[END_ENDING]
+[ENDING: WAIT]
+The gate stayed shut.
+[END_ENDING]

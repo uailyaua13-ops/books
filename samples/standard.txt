@@ -1,0 +1,12 @@
+TITLE: The Lighthouse
+TYPE: STANDARD
+COVER: 0
+
+[CHAPTER: 1]
+[CHAPTER_TITLE: The Lamp]
+Every evening Olena climbed ninety steps to light the lamp.
+[END_CHAPTER]
+[CHAPTER: 2]
+[CHAPTER_TITLE: The Ship]
+One night a ship answered with a light of its own.
+[END_CHAPTER]

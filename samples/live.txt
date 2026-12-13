@@ -1,0 +1,33 @@
+TITLE: The Dust Sweeper
+TYPE: LIVE_STORY
+COVER: 0
+
+[STATS]
+health: 10
+Sweeping: 1
+[END_STATS]
+[INVENTORY: Old Broom]
+
+[SCENE: START]
+The apprentice had one laughable skill: sweeping.
+[CHOICE]
+[OPTION: A]
+Practise on the tower floor.
+[GOTO: PRACTICE]
+[OPTION: B]
+Sweep away the storm.
+[CONDITION: Storm Sweep >= 3]
+[GOTO: STORM]
+[END_CHOICE]
+[END_SCENE]
+
+[SCENE: PRACTICE]
+[SET: Sweeping += 1]
+[EVOLVE: Sweeping >= 3 -> Storm Sweep]
+Dust spiralled higher than before.
+[GOTO: START]
+[END_SCENE]
+
+[ENDING: STORM]
+With one stroke, the sky was clean.
+[END_ENDING]
